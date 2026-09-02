@@ -1,8 +1,8 @@
 <h1 align="center">Hi 👋, I'm Madhav Grover</h1>
-<h3 align="center">Data Analyst | Data Scientist | ML Engineer </h3>
+<h3 align="center">Data Analyst | Data Scientist | Machine Learning & AI </h3>
 
 <p align="center">
-  🚀 ML Models Deployed @ Airtel Digital &nbsp; | &nbsp;
+  🚀 Built & Evaluated ML Models @ Airtel Digital &nbsp; | &nbsp;
   🎓 Data Science @ Deakin University (Distinction Avg) &nbsp; | &nbsp;
   📍 Melbourne, Australia
 </p>
@@ -16,7 +16,7 @@
 
 ## 🧠 About Me
 
-I’m a Data Scientist with hands-on experience deploying machine learning models in production at Airtel Digital, working on churn prediction, customer segmentation, and demand forecasting using real-world telecom data.
+Data Science graduate with industry experience in data analytics, machine learning and AI at Airtel Digital, working across churn prediction, customer segmentation, demand forecasting and credit-risk modelling.
 
 I specialize in building **end-to-end ML pipelines** — from data preprocessing and feature engineering to model deployment and business-facing insights.
 
