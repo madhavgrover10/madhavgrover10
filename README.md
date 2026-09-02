@@ -1,98 +1,121 @@
 <h1 align="center">Hi 👋, I'm Madhav Grover</h1>
-<h3 align="center">Data Analyst | Data Scientist | Machine Learning & AI </h3>
+
+<h3 align="center">Data Analyst | Data Scientist | Machine Learning & AI</h3>
 
 <p align="center">
-  🚀 Built & Evaluated ML Models @ Airtel Digital &nbsp; | &nbsp;
+  🚀 AI/ML & Data Analyst Intern @ Airtel Digital &nbsp; | &nbsp;
   🎓 Data Science @ Deakin University (Distinction Avg) &nbsp; | &nbsp;
   📍 Melbourne, Australia
 </p>
 
 <p align="center">
   <a href="mailto:grovermadhav@gmail.com">📧 Email</a> •
-  <a href="https://linkedin.com/in/madhav-grover-a126b1226">💼 LinkedIn</a>
+  <a href="https://linkedin.com/in/madhav-grover-a126b1226">💼 LinkedIn</a> •
+  <a href="https://madhavs-insight-suite.lovable.app">🌐 Portfolio</a>
 </p>
 
 ---
 
 ## 🧠 About Me
 
-Data Science graduate with industry experience in data analytics, machine learning and AI at Airtel Digital, working across churn prediction, customer segmentation, demand forecasting and credit-risk modelling.
+Data Science graduate with industry experience in **data analytics, machine learning and AI** at Airtel Digital.
 
-I specialize in building **end-to-end ML pipelines** — from data preprocessing and feature engineering to model deployment and business-facing insights.
+I work with **Python, SQL and Power BI** to analyse data, uncover insights and develop predictive models for real-world problems.
+
+My experience includes:
+
+- 📊 Data Analysis & Business Insights
+- 🤖 Machine Learning & Predictive Modelling
+- 📈 Time-Series Forecasting
+- 👥 Customer Segmentation
+- 👁️ Computer Vision & Deep Learning
+- 📊 Data Visualisation & Dashboards
 
 ---
 
 ## 💼 Experience
 
-### 🚀 Data Analyst / ML Intern — Airtel Digital
+### 🚀 AI/ML & Data Analyst Intern — Airtel Digital
 
-* Deployed 3 production ML models (churn prediction, segmentation, forecasting)
-* Used SHAP/LIME to explain model decisions to stakeholders
-* Automated ETL pipelines using Python & SQL
-* Built Power BI dashboards used by cross-functional teams
+- Analysed telecom customer data and developed a churn prediction model achieving **0.844 ROC-AUC** and **79% test accuracy** through feature engineering, SMOTE, classifier comparison and hyperparameter tuning.
+- Benchmarked **7 demand forecasting approaches** using chronological validation and seasonal analysis across ARIMA, SARIMA, exponential smoothing and Prophet.
+- Analysed customer behaviour and identified **3 distinct usage groups** using feature preprocessing, dimensionality reduction and K-Means clustering.
+- Built and evaluated a PyTorch credit-risk model achieving **0.77 ROC-AUC** and **0.80 recall** through behavioural feature engineering, class-weighted loss and XGBoost benchmarking.
+- Performed end-to-end data preparation and analysis using **Python and SQL**, including data cleaning, EDA, feature engineering and model preprocessing.
 
 ---
 
 ## 🚀 Featured Projects
 
-### 🧠 Metal Surface Defect Classification (CNN)
-
-* Built custom CNN using PyTorch
-* Achieved **96.4% accuracy** across 6 defect classes
-* End-to-end GPU pipeline with data augmentation
-
-🔗 https://github.com/madhavgrover10/Metal-Defect-Classification-CNN
-
----
-
 ### 📊 Telecom Customer Churn Prediction
 
-* Gradient Boosting model (ROC-AUC: **0.844**)
-* SHAP-based interpretability for business insights
-* Resolved class imbalance using SMOTE
+End-to-end customer churn analysis and predictive modelling.
 
-🔗 https://github.com/madhavgrover10/Telecom-Churn-Prediction-ML
+- Gradient Boosting model — **0.844 ROC-AUC**
+- SHAP-based model interpretability
+- Class imbalance addressed using SMOTE
+
+🔗 [View Repository](https://github.com/madhavgrover10/Telecom-Churn-Prediction-ML)
 
 ---
 
 ### 📈 Telecom Demand Forecasting
 
-* Benchmarked ARIMA, SARIMA, Prophet
-* Best model: Prophet (**SMAPE: 16.07%**)
-* 14-day forward forecasting for operational planning
+Time-series forecasting project comparing multiple forecasting approaches.
 
-🔗 https://github.com/madhavgrover10/Telecom-Demand-Forecasting-TimeSeries
+- **7 forecasting approaches** benchmarked
+- Best model: Prophet — **16.07% SMAPE**
+- **14-day forward forecasting** for operational planning
+
+🔗 [View Repository](https://github.com/madhavgrover10/Telecom-Demand-Forecasting-TimeSeries)
 
 ---
 
-## 🛠 Tech Stack
+### 🧠 Metal Surface Defect Classification
+
+CNN-based computer vision project for automated industrial defect classification.
+
+- Custom CNN built using **PyTorch**
+- **96.4% test accuracy** across 6 defect classes
+- GPU training with data augmentation
+
+🔗 [View Repository](https://github.com/madhavgrover10/Metal-Defect-Classification-CNN)
+
+---
+
+## 🛠️ Tech Stack
+
+### Data Analysis
+Python · SQL · Pandas · NumPy · Excel
+
+### Visualisation & BI
+Power BI · Tableau · Plotly · Matplotlib · Streamlit
+
+### Machine Learning
+Scikit-learn · XGBoost · PyTorch · TensorFlow
+
+### AI
+Deep Learning · Computer Vision · Explainable AI · Generative AI · LLMs
+
+### Tools & Cloud
+Git · GitHub · Docker · Google Cloud · AWS
+
+---
+
+## 🎯 What I Focus On
+
+- Turning messy data into actionable insights
+- Building predictive models for real-world problems
+- Applying machine learning and AI to business and operational challenges
+- Developing end-to-end analytical solutions
+
+---
+
+## 🤝 Let's Connect
+
+I'm open to **graduate and junior opportunities in Data Analytics, Data Science, Machine Learning and AI across Australia.**
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
-  <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white"/>
-  <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white"/>
-  <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white"/>
-  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black"/>
+  <a href="https://linkedin.com/in/madhav-grover-a126b1226">💼 LinkedIn</a> •
+  <a href="https://madhavs-insight-suite.lovable.app">🌐 Portfolio</a>
 </p>
-
----
-
-## 📊 GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=madhavgrover10&show_icons=true&theme=tokyonight"/>
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=madhavgrover10&theme=tokyonight"/>
-</p>
-
----
-
-## 🎯 Currently Working On
-
-* Deep learning for computer vision (segmentation models)
-* End-to-end ML systems and deployment
-* Real-world data science applications
-
----
