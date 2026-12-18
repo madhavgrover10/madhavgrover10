@@ -59,6 +59,18 @@ Where rent is rising fastest in Melbourne, and where it takes the biggest share 
 
 ---
 
+### 💳 Credit Card Default Prediction
+
+Predicting which credit card customers will miss next month's payment, on 30,000 customers.
+
+- PyTorch neural network compared with **XGBoost**: **0.77 vs 0.76 ROC-AUC**
+- Class-weighted loss and threshold tuning: **75% of defaulters caught** at a 0.40 cut-off
+- Behavioural features from repayment history, with the model's limits documented
+
+🔗 [View Repository](https://github.com/madhavgrover10/Credit-Card-Default-Risk)
+
+---
+
 ### 📊 Telecom Customer Churn Prediction
 
 End-to-end customer churn analysis and predictive modelling.
