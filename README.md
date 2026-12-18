@@ -35,7 +35,7 @@ My experience includes:
 
 ## 💼 Experience
 
-### 🚀 AI/ML & Data Analyst Intern — Airtel Digital
+### 🚀 AI/ML & Data Analyst Intern, Airtel Digital
 
 - Analysed telecom customer data and developed a churn prediction model achieving **0.844 ROC-AUC** and **79% test accuracy** through feature engineering, SMOTE, classifier comparison and hyperparameter tuning.
 - Benchmarked **7 demand forecasting approaches** using chronological validation and seasonal analysis across ARIMA, SARIMA, exponential smoothing and Prophet.
@@ -75,7 +75,7 @@ Predicting which credit card customers will miss next month's payment, on 30,000
 
 End-to-end customer churn analysis and predictive modelling.
 
-- Gradient Boosting model — **0.844 ROC-AUC**
+- Gradient Boosting model: **0.844 ROC-AUC**
 - Explained with LIME and permutation importance
 - Class imbalance addressed using SMOTE
 
@@ -88,7 +88,7 @@ End-to-end customer churn analysis and predictive modelling.
 Time-series forecasting project comparing multiple forecasting approaches.
 
 - **7 forecasting approaches** benchmarked
-- Best model: Prophet — **16.07% SMAPE**
+- Best model: Prophet, **16.07% SMAPE**
 - **14-day forward forecasting** for operational planning
 
 🔗 [View Repository](https://github.com/madhavgrover10/Telecom-Demand-Forecasting-TimeSeries)
