@@ -47,6 +47,18 @@ My experience includes:
 
 ## 🚀 Featured Projects
 
+### 🏠 Melbourne Rental Affordability
+
+Where rent is rising fastest in Melbourne, and where it takes the biggest share of income, across 110 areas.
+
+- Combined public rent, ABS Census income and train station data in **SQLite**, answered with **SQL** (CTEs, joins, window functions)
+- **34 of 110 areas** identified as "squeezed", mostly in the outer south-east
+- Interactive dashboards in **Tableau Public** and **Power BI**, plus an Excel summary with a what-if scenario
+
+🔗 [View Repository](https://github.com/madhavgrover10/Melbourne-Rental-Affordability)
+
+---
+
 ### 📊 Telecom Customer Churn Prediction
 
 End-to-end customer churn analysis and predictive modelling.
