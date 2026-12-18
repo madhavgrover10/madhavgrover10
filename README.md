@@ -40,7 +40,7 @@ My experience includes:
 - Analysed telecom customer data and developed a churn prediction model achieving **0.844 ROC-AUC** and **79% test accuracy** through feature engineering, SMOTE, classifier comparison and hyperparameter tuning.
 - Benchmarked **7 demand forecasting approaches** using chronological validation and seasonal analysis across ARIMA, SARIMA, exponential smoothing and Prophet.
 - Analysed customer behaviour and identified **3 distinct usage groups** using feature preprocessing, dimensionality reduction and K-Means clustering.
-- Built and evaluated a PyTorch credit-risk model achieving **0.77 ROC-AUC** and **0.80 recall** through behavioural feature engineering, class-weighted loss and XGBoost benchmarking.
+- Built and evaluated a PyTorch credit-risk model achieving **0.77 ROC-AUC** and **76% recall** (at a 0.40 threshold) through behavioural feature engineering, class-weighted loss and XGBoost benchmarking.
 - Performed end-to-end data preparation and analysis using **Python and SQL**, including data cleaning, EDA, feature engineering and model preprocessing.
 
 ---
@@ -52,7 +52,7 @@ My experience includes:
 End-to-end customer churn analysis and predictive modelling.
 
 - Gradient Boosting model — **0.844 ROC-AUC**
-- SHAP-based model interpretability
+- Explained with LIME and permutation importance
 - Class imbalance addressed using SMOTE
 
 🔗 [View Repository](https://github.com/madhavgrover10/Telecom-Churn-Prediction-ML)
@@ -73,10 +73,10 @@ Time-series forecasting project comparing multiple forecasting approaches.
 
 ### 🧠 Metal Surface Defect Classification
 
-CNN-based computer vision project for automated industrial defect classification.
+Computer vision project for automated industrial defect classification.
 
-- Custom CNN built using **PyTorch**
-- **96.4% test accuracy** across 6 defect classes
+- Custom CNN built in **PyTorch** (89% test accuracy)
+- Transfer learning with a pretrained **ResNet-18**: **96.4% test accuracy** across 6 defect classes
 - GPU training with data augmentation
 
 🔗 [View Repository](https://github.com/madhavgrover10/Metal-Defect-Classification-CNN)
